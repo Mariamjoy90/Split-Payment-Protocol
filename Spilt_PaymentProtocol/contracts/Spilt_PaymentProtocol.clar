@@ -451,7 +451,6 @@
     (ok true)
   )
 )
-
 ;; Remove recipient (only if split is mutable)
 (define-public (remove-recipient (split-id uint) (recipient principal))
   (let
