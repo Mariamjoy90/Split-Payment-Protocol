@@ -483,7 +483,6 @@
     (ok true)
   )
 )
-
 ;; Pause split (creator only)
 (define-public (pause-split (split-id uint))
   (let
