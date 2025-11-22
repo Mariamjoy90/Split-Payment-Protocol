@@ -538,7 +538,6 @@
     (ok true)
   )
 )
-
 ;; Update max recipients (contract owner only)
 (define-public (update-max-recipients (new-max uint))
   (begin
