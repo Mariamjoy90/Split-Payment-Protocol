@@ -324,7 +324,6 @@
     (ok new-payment-id)
   )
 )
-
 ;; Claim available balance
 (define-public (claim-balance (split-id uint))
   (let
