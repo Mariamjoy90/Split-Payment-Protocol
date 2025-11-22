@@ -209,7 +209,6 @@
 )
 
 ;; Public functions
-
 ;; Create a new split payment configuration
 (define-public (create-split
   (name (string-ascii 100))
