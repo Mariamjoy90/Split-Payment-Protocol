@@ -364,7 +364,6 @@
     (ok claimable)
   )
 )
-
 ;; Update recipient percentage (only if split is mutable)
 (define-public (update-recipient-percentage
   (split-id uint)
