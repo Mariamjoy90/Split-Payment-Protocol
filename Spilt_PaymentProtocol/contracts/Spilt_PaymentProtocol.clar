@@ -262,7 +262,6 @@
 (define-private (create-recipient-tuple (recipient principal) (percentage uint))
   { recipient: recipient, percentage: percentage }
 )
-
 ;; Send payment to split
 (define-public (send-payment (split-id uint) (amount uint))
   (let
