@@ -121,7 +121,6 @@
 (define-read-only (get-payment-nonce)
   (var-get payment-id-nonce)
 )
-
 ;; Calculate claimable amount for recipient
 (define-read-only (calculate-claimable (split-id uint) (recipient principal))
   (match (map-get? split-recipients { split-id: split-id, recipient: recipient })
