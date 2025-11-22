@@ -168,7 +168,6 @@
     { split-id: split-id, index: (+ index u1) }
   )
 )
-
 ;; Helper function to distribute to single recipient
 (define-private (distribute-to-recipient
   (recipient-index uint)
