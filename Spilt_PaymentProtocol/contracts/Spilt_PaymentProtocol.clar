@@ -67,7 +67,6 @@
     is-distributed: bool
   }
 )
-
 ;; Track all recipients for a split
 (define-map split-recipient-list
   { split-id: uint, index: uint }
