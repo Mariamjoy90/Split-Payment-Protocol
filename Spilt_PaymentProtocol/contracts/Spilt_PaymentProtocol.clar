@@ -520,7 +520,6 @@
     (ok true)
   )
 )
-
 ;; Close split permanently (creator only)
 (define-public (close-split (split-id uint))
   (let
